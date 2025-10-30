@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KanbanApp", "KanbanApp\KanbanApp\KanbanApp.csproj", "{0814549F-B14C-49DD-9B53-A8E5AC6DA0FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KanbanApp.Client", "KanbanApp\KanbanApp.Client\KanbanApp.Client.csproj", "{4A314EDF-B819-40F8-B713-7210BB1A6BFD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KanbanApp.Shared", "KanbanApp.Shared\KanbanApp.Shared.csproj", "{AB0D7D8C-FBA4-4B98-9611-E6B2B892C99C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0814549F-B14C-49DD-9B53-A8E5AC6DA0FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0814549F-B14C-49DD-9B53-A8E5AC6DA0FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0814549F-B14C-49DD-9B53-A8E5AC6DA0FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0814549F-B14C-49DD-9B53-A8E5AC6DA0FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A314EDF-B819-40F8-B713-7210BB1A6BFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A314EDF-B819-40F8-B713-7210BB1A6BFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A314EDF-B819-40F8-B713-7210BB1A6BFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A314EDF-B819-40F8-B713-7210BB1A6BFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB0D7D8C-FBA4-4B98-9611-E6B2B892C99C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB0D7D8C-FBA4-4B98-9611-E6B2B892C99C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB0D7D8C-FBA4-4B98-9611-E6B2B892C99C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB0D7D8C-FBA4-4B98-9611-E6B2B892C99C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {040C4C7E-6C2F-47A1-865E-2F1D9F0A1F9B}
+	EndGlobalSection
+EndGlobal
